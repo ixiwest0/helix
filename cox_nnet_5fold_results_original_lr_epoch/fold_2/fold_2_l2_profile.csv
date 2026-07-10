@@ -1,0 +1,2 @@
+fold,l2_log,l2_reg,final_train_loss,final_val_loss,final_val_cindex,best_val_cindex,selected_gene_count,train_n,val_n,test_n
+2,-1.0,0.36787944117144233,2.4835877418518066,2.2222065925598145,0.6002239641657335,0.6013437849944009,255,215,54,30

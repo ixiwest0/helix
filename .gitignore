@@ -3,8 +3,3 @@ __pycache__/
 *.py[cod]
 .venv/
 .mplconfig/
-
-5fold_unicox_p*/
-cox_nnet_5fold_results*/
-cox_nnet_p005_fold3*/
-*.pt

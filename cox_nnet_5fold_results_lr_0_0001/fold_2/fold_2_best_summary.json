@@ -1,0 +1,18 @@
+{
+  "fold": 2,
+  "l2_log": -1.0,
+  "l2_reg": 0.36787944117144233,
+  "final_train_loss": 2.494964599609375,
+  "final_val_loss": 2.196392774581909,
+  "final_val_cindex": 0.5979843225083986,
+  "best_val_cindex": 0.6091825307950728,
+  "selected_gene_count": 255,
+  "train_n": 215,
+  "val_n": 54,
+  "test_n": 30,
+  "test_cindex": 0.681592039800995,
+  "learning_rate": 0.0001,
+  "max_iter": 4000,
+  "patience": 1000,
+  "eval_step": 23
+}
